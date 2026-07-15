@@ -1,0 +1,76 @@
+name: ✨ Feature
+description: Nova funcionalidade ou melhoria
+title: "feat: "
+labels: ["type:feat"]
+body:
+  - type: dropdown
+    id: company
+    attributes:
+      label: Company / Empresa
+      options:
+        - olv-hq
+        - olivers
+        - langs1774
+        - apizza
+        - rajah
+        - databite
+        - canaisdark
+        - busson
+        - newco
+        - ghost-lab7
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioridade
+      options:
+        - P0 (blocker — <24h)
+        - P1 (essa quinzena)
+        - P2 (esse mês)
+        - P3 (backlog)
+      default: 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema / Motivação
+      description: Qual dor essa feature resolve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução proposta
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de aceite
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: deploy
+    attributes:
+      label: Deploy target (se aplicável)
+      description: Cloudflare Workers/Pages, Dokploy, PM2, Static, N/A
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notas técnicas / dependências
+    validations:
+      required: false

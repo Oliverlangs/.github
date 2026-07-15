@@ -1,0 +1,87 @@
+name: 🐛 Bug
+description: Reportar comportamento incorreto ou regressão
+title: "fix: "
+labels: ["type:fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar. Preencha os campos abaixo pra acelerar diagnóstico.
+
+  - type: dropdown
+    id: company
+    attributes:
+      label: Company / Empresa
+      options:
+        - olv-hq
+        - olivers
+        - langs1774
+        - apizza
+        - rajah
+        - databite
+        - canaisdark
+        - busson
+        - newco
+        - ghost-lab7
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioridade
+      options:
+        - P0 (blocker — <24h)
+        - P1 (essa quinzena)
+        - P2 (esse mês)
+        - P3 (backlog)
+      default: 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o comportamento observado
+      placeholder: "Ao clicar em X, esperava Y mas aconteceu Z"
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Como reproduzir
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Ambiente
+      value: |
+        - Máquina:
+        - OS:
+        - Versão/commit:
+        - Deploy target:
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Screenshots
+      render: shell
+    validations:
+      required: false

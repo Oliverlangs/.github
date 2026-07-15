@@ -1,0 +1,12 @@
+# CODEOWNERS default — Grupo OLV
+# Herança global: qualquer repo que não sobrescrever herda esse fallback.
+# Regras específicas devem viver em .github/CODEOWNERS dentro de cada repo.
+
+* @Oliverlangs
+
+# Diretórios comuns cross-repo (podem ser override por repos específicos)
+/skills/          @Oliverlangs
+/brain/           @Oliverlangs
+/local-ops/       @Oliverlangs
+/docs/            @Oliverlangs
+/.github/         @Oliverlangs

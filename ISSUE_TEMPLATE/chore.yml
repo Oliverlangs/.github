@@ -1,0 +1,47 @@
+name: 🔧 Chore
+description: Manutenção, refactor, config, deps
+title: "chore: "
+labels: ["type:chore"]
+body:
+  - type: dropdown
+    id: company
+    attributes:
+      label: Company / Empresa
+      options:
+        - olv-hq
+        - olivers
+        - langs1774
+        - apizza
+        - rajah
+        - databite
+        - canaisdark
+        - busson
+        - newco
+        - ghost-lab7
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioridade
+      options:
+        - P0 (blocker — <24h)
+        - P1 (essa quinzena)
+        - P2 (esse mês)
+        - P3 (backlog)
+      default: 3
+
+  - type: textarea
+    id: what
+    attributes:
+      label: O que precisa ser feito
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Por que
+    validations:
+      required: true
